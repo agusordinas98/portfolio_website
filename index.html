@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A portfolio website showcasing my projects and skills.">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header role="banner">
+        <h1>My Portfolio</h1>
+        <button id="menu-toggle" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation" type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav id="main-nav" role="navigation">
+            <ul>
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main role="main">
+        <section id="about-me" role="region" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>Hello! I'm a passionate developer with experience in web development, data analysis, and machine learning. I enjoy creating innovative solutions and learning new technologies.</p>
+        </section>
+
+        <section id="projects" role="region" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <div class="filter-buttons">
+                <button data-filter="all" class="filter-btn active">All</button>
+                <button data-filter="web" class="filter-btn">Web</button>
+                <button data-filter="ml" class="filter-btn">ML</button>
+                <button data-filter="mobile" class="filter-btn">Mobile</button>
+            </div>
+            <div class="projects-grid">
+                <article class="project" data-category="web">
+                    <h3>Project One</h3>
+                    <figure>
+                        <img src="project1.png" alt="Screenshot of Project One">
+                        <figcaption>A web application that allows users to track their fitness goals.</figcaption>
+                    </figure>
+                    <p>This project is a full-stack web application built with React and Django. It features user authentication, data visualization, and a responsive design.</p>
+                </article>
+
+                <article class="project" data-category="ml">
+                    <h3>Project Two</h3>
+                    <figure>
+                        <img src="project2.png" alt="Screenshot of Project Two">
+                        <figcaption>A machine learning model that predicts housing prices based on various features</figcaption>
+                    </figure>
+                    <p>This project is a machine learning model built with Python and scikit-learn. It uses a dataset of housing features to train a regression model that can predict the price of a house.</p>
+                </article>
+
+                <article class="project" data-category="mobile">
+                    <h3>Project Three</h3>
+                    <figure>
+                        <img src="project3.png" alt="Screenshot of Project Three">
+                        <figcaption>A mobile app that helps users manage their daily tasks.</figcaption>
+                    </figure>
+                    <p>This project is a mobile application built with React Native. It allows users to create, edit, and delete tasks, as well as set reminders and organize tasks into categories.</p>    
+                </article>
+
+                <article class="project" data-category="web">
+                    <h3>Project Four</h3>
+                    <figure>
+                        <img src="project4.png" alt="Screenshot of Project Four">
+                        <figcaption>An e-commerce website with shopping cart functionality.</figcaption>
+                    </figure>
+                    <p>This project is a full-stack e-commerce site built with Node.js and Express. It includes user authentication, product catalog, shopping cart, and payment integration.</p>
+                </article>
+
+                <article class="project" data-category="ml">
+                    <h3>Project Five</h3>
+                    <figure>
+                        <img src="project5.png" alt="Screenshot of Project Five">
+                        <figcaption>A sentiment analysis tool for social media posts.</figcaption>
+                    </figure>
+                    <p>This project uses natural language processing with Python and NLTK to analyze sentiment in text data. It processes social media posts and classifies them as positive, negative, or neutral.</p>
+                </article>
+
+                <article class="project" data-category="mobile">
+                    <h3>Project Six</h3>
+                    <figure>
+                        <img src="project6.png" alt="Screenshot of Project Six">
+                        <figcaption>A fitness tracking app with workout plans.</figcaption>
+                    </figure>
+                    <p>This mobile app, developed with Flutter, provides personalized workout plans, tracks exercises, and monitors progress with charts and statistics.</p>
+                </article>
+            </div>
+
+        <section id="skills" role="region" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills</h2>
+            <ul>
+                <li>Programming Languages: Python, JavaScript, HTML/CSS</li>
+                <li>Frameworks: React, Django</li>
+                <li>Tools: Git, Docker</li>
+            </ul>
+        </section>
+
+        <section id="contact" role="region" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Contact</h2>
+            <p>You can reach me at <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+
+            <form action="submit_form.php" method="post" role="form" aria-labelledby="contact-heading" id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error" id="name-error"></span>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error" id="email-error"></span>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <span class="error" id="message-error"></span>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="">
+    </div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
